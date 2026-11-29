@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+env/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build files
+build/
+dist/
+release/
+*.spec
+
+# Old files
+old/
+
+# Logs and local data
+*.log
